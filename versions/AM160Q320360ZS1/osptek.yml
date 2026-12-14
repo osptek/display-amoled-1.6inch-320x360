@@ -4,7 +4,7 @@ size: "1.6"
 panel: amoled
 resolution: 320x360
 interface: [qspi]
-driver: CO5300x1
+driver: CO5300
 touch: CST820
 outline: null
-active_area: 30.4 x 27.02 mm
+active_area: 27.02 x 30.4 mm

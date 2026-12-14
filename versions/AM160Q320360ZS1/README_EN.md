@@ -2,13 +2,13 @@
 
 <h1 align="center">OSPTEK 1.6″ AMOLED Display 320×360 (AM160Q320360ZS1)</h1>
 
-<p align="center"><b>AMOLED module · QSPI · CO5300x1</b></p>
+<p align="center"><b>AMOLED module · QSPI · CO5300</b></p>
 
 <p align="center"><a href="./README.md">简体中文</a> | English · <a href="../../README_EN.md">Family index</a></p>
 
 <p align="center">
   <img alt="Interface: QSPI" src="https://img.shields.io/badge/Interface-QSPI-27AE60?style=flat-square" />
-  <img alt="Driver: CO5300x1" src="https://img.shields.io/badge/Driver-CO5300x1-E7352C?style=flat-square" />
+  <img alt="Driver: CO5300" src="https://img.shields.io/badge/Driver-CO5300-E7352C?style=flat-square" />
   <img alt="Touch: CST820" src="https://img.shields.io/badge/Touch-CST820-F39C12?style=flat-square" />
 </p>
 
@@ -32,9 +32,9 @@
 | Type | AMOLED |
 | Resolution | 320×360 |
 | Outline | — |
-| Active area | 30.4 x 27.02 mm |
+| Active area | 27.02 x 30.4 mm |
 | Interface | QSPI |
-| Driver IC | CO5300x1 |
+| Driver IC | CO5300 |
 | Touch IC | CST820 |
 
 > Full outline, FPC definition, power, and timing follow the product datasheet / driver IC datasheet.

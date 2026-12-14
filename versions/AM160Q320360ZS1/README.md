@@ -2,13 +2,13 @@
 
 <h1 align="center">OSPTEK 1.6″ AMOLED 显示屏 320×360（AM160Q320360ZS1）</h1>
 
-<p align="center"><b>AMOLED 模组 · QSPI · CO5300x1</b></p>
+<p align="center"><b>AMOLED 模组 · QSPI · CO5300</b></p>
 
 <p align="center"><a href="./README_EN.md">English</a> | 简体中文 · <a href="../../README.md">规格族索引</a></p>
 
 <p align="center">
   <img alt="Interface: QSPI" src="https://img.shields.io/badge/Interface-QSPI-27AE60?style=flat-square" />
-  <img alt="Driver: CO5300x1" src="https://img.shields.io/badge/Driver-CO5300x1-E7352C?style=flat-square" />
+  <img alt="Driver: CO5300" src="https://img.shields.io/badge/Driver-CO5300-E7352C?style=flat-square" />
   <img alt="Touch: CST820" src="https://img.shields.io/badge/Touch-CST820-F39C12?style=flat-square" />
 </p>
 
@@ -32,9 +32,9 @@
 | 类型 | AMOLED |
 | 分辨率 | 320×360 |
 | 外形尺寸 | — |
-| 有效显示区域 | 30.4 x 27.02 mm |
+| 有效显示区域 | 27.02 x 30.4 mm |
 | 接口 | QSPI |
-| 驱动 IC | CO5300x1 |
+| 驱动 IC | CO5300 |
 | 触摸驱动 | CST820 |
 
 > 完整外形尺寸、FPC 定义、供电与时序以产品规格书 / 驱动手册为准。

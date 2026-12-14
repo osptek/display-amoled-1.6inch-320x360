@@ -58,7 +58,7 @@
       <br>
       <b>AM160Q320360ZS1</b>
       <br>
-      <sub>CO5300x1 · QSPI · 触摸 CST820 · <a href="./versions/AM160Q320360ZS1/">完整资料 →</a></sub>
+      <sub>CO5300 · QSPI · 触摸 CST820 · <a href="./versions/AM160Q320360ZS1/">完整资料 →</a></sub>
     </td>
   </tr>
 </table>
@@ -68,7 +68,7 @@
 | 版本 | 驱动 IC | 触摸驱动 | 接口 | |
 | :--- | :--- | :--- | :--- | :--- |
 | AM160Q320360ZS | CO5300x1 | CST820 | QSPI | [完整资料](./versions/AM160Q320360ZS/) |
-| AM160Q320360ZS1 | CO5300x1 | CST820 | QSPI | [完整资料](./versions/AM160Q320360ZS1/) |
+| AM160Q320360ZS1 | CO5300 | CST820 | QSPI | [完整资料](./versions/AM160Q320360ZS1/) |
 
 </sub>
 

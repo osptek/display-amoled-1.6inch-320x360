@@ -58,7 +58,7 @@ Repo id: `display-amoled-1.6inch-320x360`
       <br>
       <b>AM160Q320360ZS1</b>
       <br>
-      <sub>CO5300x1 · QSPI · Touch CST820 · <a href="./versions/AM160Q320360ZS1/">Full docs →</a></sub>
+      <sub>CO5300 · QSPI · Touch CST820 · <a href="./versions/AM160Q320360ZS1/">Full docs →</a></sub>
     </td>
   </tr>
 </table>
@@ -68,7 +68,7 @@ Repo id: `display-amoled-1.6inch-320x360`
 | Version | Driver IC | Touch IC | Interface | |
 | :--- | :--- | :--- | :--- | :--- |
 | AM160Q320360ZS | CO5300x1 | CST820 | QSPI | [Full docs](./versions/AM160Q320360ZS/) |
-| AM160Q320360ZS1 | CO5300x1 | CST820 | QSPI | [Full docs](./versions/AM160Q320360ZS1/) |
+| AM160Q320360ZS1 | CO5300 | CST820 | QSPI | [Full docs](./versions/AM160Q320360ZS1/) |
 
 </sub>
 
